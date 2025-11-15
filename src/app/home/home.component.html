@@ -1,0 +1,10 @@
+<h3>Products</h3>
+
+<p *ngIf="loading">Loading...</p>
+
+<div *ngIf="!loading">
+  <div *ngFor="let p of products" class="card">
+    <h4>{{ p.title }}</h4>
+    <p>Price: ${{ p.price }}</p>
+  </div>
+</div>
